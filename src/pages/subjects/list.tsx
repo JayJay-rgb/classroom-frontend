@@ -42,7 +42,7 @@ const Subjectlist=()=>{
           },
           {
               id: "department",
-          accessorKey: "department",
+          accessorKey: "department.name",
           size:150,
           header:()=><p className="column-title">Department</p>,
           cell:({getValue})=> <Badge>{getValue<string>()}</Badge>},
